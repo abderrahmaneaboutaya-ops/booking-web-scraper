@@ -1,0 +1,5 @@
+self.Results_Table = QtWidgets.QTableWidget(parent=self.centralwidget)
+        self.Results_Table.setObjectName("Results_Table")
+        self.Results_Table.setColumnCount(0)
+        self.Results_Table.setRowCount(0)
+        self.verticalLayout_4.addWidget(self.Results_Table)
